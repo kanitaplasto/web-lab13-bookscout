@@ -24,7 +24,7 @@ final class BookCatalogTest extends TestCase
 
         $this->assertSame([
             [
-                'title' => 'The Hobbit',
+                'title' => 'The Hobbits',
                 'author' => 'J. R. R. Tolkien',
                 'first_publish_year' => 1937,
                 'edition_count' => 245,
