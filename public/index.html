@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Search books using the Open Library catalogue.">
+    <title>BookScout | Find your next book</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="site-header">
+        <a class="brand" href="./" aria-label="BookScout home">
+            <span class="brand-icon">B</span>
+            <span>BookScout</span>
+        </a>
+        <span class="header-note">A little help finding your next read</span>
+    </header>
+
+    <main class="page-wrap">
+        <section class="hero">
+            <p class="eyebrow">OPEN LIBRARY SEARCH</p>
+            <h1>Find a book worth<br><span>getting lost in.</span></h1>
+            <p class="hero-copy">Search by title or author and explore books from the Open Library catalogue.</p>
+
+            <form id="search-form" class="search-form">
+                <label class="sr-only" for="search-input">Book title or author</label>
+                <input id="search-input" name="q" type="search" maxlength="80"
+                    placeholder="Try “The Hobbit” or “Tolkien”" autocomplete="off" required>
+                <button type="submit">Search books <span aria-hidden="true">→</span></button>
+            </form>
+            <p class="search-tip">Try: Dune, Agatha Christie, or The Lord of the Rings</p>
+        </section>
+
+        <section class="results-section" aria-live="polite">
+            <div class="results-heading">
+                <div>
+                    <p class="eyebrow">YOUR DISCOVERIES</p>
+                    <h2 id="results-title">Popular searches start here</h2>
+                </div>
+                <span id="result-count" class="result-count"></span>
+            </div>
+            <div id="message" class="message">
+                <span class="message-icon">✦</span>
+                <p>Enter a book title or an author's name above to get started.</p>
+            </div>
+            <div id="book-grid" class="book-grid"></div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <span>BookScout · IT 2001 Web Programming · Lab 13</span>
+        <span>Book information provided by Open Library</span>
+    </footer>
+
+    <script src="js/app.js" defer></script>
+</body>
+</html>

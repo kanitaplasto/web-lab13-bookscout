@@ -1,0 +1,6 @@
+BookScout is based on the supplied Lab 13 starter structure.
+The weather example was replaced with a book search app using the Open Library Search API.
+Composer, PHPUnit, the Dockerfile layout, and the GitHub Actions workflow follow the starter.
+No API key or secret is required.
+Run tests with: composer install && vendor/bin/phpunit
+Run locally with: php -S localhost:8000 -t public
