@@ -124,3 +124,14 @@ Submit these two links on the LMS:
 2. Live application URL.
 
 Keep the repository public and leave the deployed service running until grading is finished.
+
+## Live Application
+
+https://web-lab13-bookscout.onrender.com/
+
+## Red run (not deployed)
+
+The following GitHub Actions run failed because of an intentional test
+failure. Render did not deploy this commit.
+
+https://github.com/kanitaplasto/web-lab13-bookscout/actions/runs/52777227889
